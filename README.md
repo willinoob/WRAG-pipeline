@@ -1,6 +1,6 @@
 # WRAG Assistant
 
-Voici WRAG : un assistant documentaire multilingue basé sur une architecture **RAG** (*Retrieval-Augmented Generation*). Il permet d'indexer des documents PDF et permet au LLM de forunir des réponses strictement sourcées et vérifiables.
+Voici WRAG : un assistant documentaire multilingue basé sur une architecture **RAG** (*Retrieval-Augmented Generation*). Il permet d'indexer des documents PDF et permet au LLM de fournir des réponses strictement sourcées et vérifiables.
 
 ## Fonctionnalités
 
