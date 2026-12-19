@@ -122,6 +122,6 @@ rag-assistant/
 - [x]  la recherche hybride avec RRF et le reranking 
 - [x] Génération sourcée et multilingue avec Gemini
 - [ ] Exposition via API REST (FastAPI + Swagger)
-- [ ] Interface web simple (Streamlit)
+- [x] Interface web simple (Streamlit)
 - [ ] Évaluation quantitative du pipeline
 - [ ] réecriture en rust (si quelqu'un veut bien m'aider )
