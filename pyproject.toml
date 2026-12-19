@@ -1,0 +1,26 @@
+[project]
+name = "rag-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "willinoob", email = "williambadabo5@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "faiss-cpu>=1.16.1",
+    "fastapi>=0.168.1",
+    "google-genai>=3.10.0",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
+    "uvicorn>=0.57.0",
+]
+
+[project.scripts]
+rag-assistant = "rag_assistant:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
